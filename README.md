@@ -22,20 +22,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Intuit TurboTax](https://turbotax.intuit.com/)**  
-  **The dominant commercial DIY tax platform in the US.** Guided interview mode, import from prior returns and financial institutions, and multiple tiers from Free Edition to Full Service. **Criticized for upselling and pricing that escalates with complexity**—a common trigger for users seeking alternatives . No free tier for complex returns; Free Edition limited to simple W-2/1099-INT filers.
-
-- **[H&R Block](https://www.hrblock.com/)**  
-  **The other major US DIY and assisted tax brand.** Online DIY products and in-person offices. Competes directly with TurboTax on features and price promotions. No open-source components.
-
-- **[FreeTaxUSA](https://www.freetaxusa.com/)**  
-  **Budget-friendly US federal filing.** **Free federal filing** for all supported forms; state returns charged separately (~$15–$20). Positioned for price-sensitive filers who want a proven platform without TurboTax's upsells.
-
-- **[Cash App Taxes](https://cash.app/taxes)**  
-  **Free federal and state filing from Block (Square).** Free for both federal and state returns, with a mobile-first workflow. No paid tiers for individual filers. Positioned for simple to moderately complex returns.
-
-- **[April](https://april.tax/)**  
-  **Embedded tax platform that lets financial apps offer AI-powered filing.** White-label integration API, IRS-certified filing backend, and year-round tax insights. **Closed-source/proprietary**; positioned for fintech partners rather than direct consumer use .
+| Platform | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit TurboTax](https://turbotax.intuit.com/)** | Dominant commercial US DIY tax platform with guided interviews and prior-return/financial-institution imports. | Starts at **$0** (Free Edition); Deluxe **~$49–$79** federal; Premier **~$99–$139** federal; **+$59–$69/state**. | **Free forever** for simple Form 1040 returns only (W-2, limited 1099-INT/DIV without Schedule B, standard deduction, EITC, CTC, student loan interest). Excludes itemized deductions (Schedule A), unemployment (1099-G), stocks/crypto, rentals, and self-employment (1099-NEC). | **Intuit Inc.**: ~$73B–$75B market cap; $21.45B annual revenue (FY 2026). |
+| **[Cash App Taxes](https://cash.app/taxes)** | Mobile-first US federal and state DIY tax filing platform from Block (Square) with audit defense included. | **$0** for both federal and state returns (no paid tiers or add-on fees). | **Free forever** for all supported forms (including W-2, 1099-NEC/Schedule C, Schedule E, stocks, and crypto). Excludes multiple-state/part-year/non-resident state returns, foreign earned income (1040-NR), corporate/partnership/trust returns, and prior-year returns; requires a Cash App account. | **Block, Inc.**: ~$45B–$47B market cap; $24.19B annual revenue (FY 2025). |
+| **[H&R Block](https://www.hrblock.com/)** | Major US DIY and assisted tax brand offering online filing and in-person offices with a real-time price preview. | Starts at **$0** (Free Online); Deluxe **$35–$55** federal; Premium **$70–$85+** federal; Self-Employed **$85–$115+** federal; **+$37–$40/state**. | **Free forever** for simple returns (W-2, unemployment 1099-G, retirement 1099-R, student loan interest/tuition, EITC, CTC, plus 1 free state return). Excludes itemized deductions (Schedule A), HSA (Form 8889), investments, rentals, and self-employment. | **H&R Block, Inc.**: ~$5.5B–$6.04B market cap; $3.95B annual revenue (FY 2026). |
+| **[FreeTaxUSA](https://www.freetaxusa.com/)** | Budget-friendly US federal filing platform for simple to complex returns without aggressive upsells. | **$0** federal for all supported forms; **$15.99/state**; optional Deluxe Support **$7.99**, Pro Support **$44.99**. | **Free forever** for all federal forms (including itemized deductions, investments, rental property, and Schedule C self-employment). State e-filing is not free ($15.99/state) unless qualifying via IRS Free File income limits. | **TaxHawk, Inc.** (private): ~$35M–$100M est. annual revenue. |
+| **[April](https://april.tax/)** | Embedded, white-label AI-powered tax API and filing backend for fintechs, neobanks, and wealth platforms. | **B2B enterprise contracts** (no direct-to-consumer retail tiers; white-label API pricing negotiated per partner based on filing volume and integration depth). | **No self-serve consumer free tier**; B2B partner sandbox/evaluation access is provided during enterprise onboarding. | **April** (private): ~$1M–$10M est. annual revenue; ~$100M–$250M est. valuation ($78M raised). |
 
 ## Open-Source GitHub Projects
 
