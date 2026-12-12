@@ -1,26 +1,39 @@
-# Awesome-Consumer-Tax-Preparation
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Consumer Tax Preparation Banner" width="100%" />
+</p>
 
-## Top Consumer Tax Preparation Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on DIY Filing, Document Parsing & Self-Hosted Tax Engines*  
-**Last updated: March 2026**
+# 🧾 Awesome Consumer Tax Preparation
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Consumer Tax Preparation**. These tools help individuals prepare and file personal tax returns—covering everything from commercial DIY filing platforms with guided interviews to open-source engines that calculate tax deterministically and keep your financial data on your own device.
+> **Curated List of Consumer Tax Preparation SaaS Platforms & Open-Source Tax Engines**  
+> *Focused on DIY Income Tax Filing, Automated Document Parsing, Local-First AI Tax Agents & Self-Hosted Calculators*  
+> **Last updated: December 2026**
 
-**Examples** include Intuit TurboTax, H&R Block, FreeTaxUSA, Cash App Taxes, SelfTax, and itr-agent (the category leaders).
+This repository tracks notable **commercial SaaS tax platforms** and **open-source personal tax preparation projects**. These tools help individuals prepare, calculate, and file personal income tax returns—covering everything from guided DIY filing software (TurboTax, H&R Block, FreeTaxUSA, Cash App Taxes) to privacy-first, deterministic open-source tax engines (Tax-Calculator, SelfTax, itr-agent, OpenTaxSolver) that keep your sensitive financial data on your own device.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted tax calculation, open-source document parsing, and community-driven filing assistance—ideal for taxpayers seeking privacy, avoiding per-return fees, and understanding the math behind their return. The open-source landscape has matured significantly: **SelfTax** provides a free AI-powered tax engine with deterministic math and local-only processing , **itr-agent** offers a local-first ITR filing agent for Indian taxpayers , and **OpenTaxSolver** remains a long-standing GPL-licensed federal/state calculator .
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+---
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global tax preparation software market is estimated at roughly **$10.1 billion in 2026** (within a broader $10B–$23B+ tax technology ecosystem), with the United States representing the largest consumer hub. The sector is **highly concentrated (an oligopoly)** dominated by Intuit TurboTax (~37% market share) and H&R Block, sustained by heavy seasonal marketing, financial-ecosystem lock-in, and high switching costs—though budget challengers (FreeTaxUSA, Cash App Taxes) and local-first open-source engines are steadily gaining traction.
+
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,47 +43,66 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[FreeTaxUSA](https://www.freetaxusa.com/)** | Budget-friendly US federal filing platform for simple to complex returns without aggressive upsells. | **$0** federal for all supported forms; **$15.99/state**; optional Deluxe Support **$7.99**, Pro Support **$44.99**. | **Free forever** for all federal forms (including itemized deductions, investments, rental property, and Schedule C self-employment). State e-filing is not free ($15.99/state) unless qualifying via IRS Free File income limits. | **TaxHawk, Inc.** (private): ~$35M–$100M est. annual revenue. |
 | **[April](https://april.tax/)** | Embedded, white-label AI-powered tax API and filing backend for fintechs, neobanks, and wealth platforms. | **B2B enterprise contracts** (no direct-to-consumer retail tiers; white-label API pricing negotiated per partner based on filing volume and integration depth). | **No self-serve consumer free tier**; B2B partner sandbox/evaluation access is provided during enterprise onboarding. | **April** (private): ~$1M–$10M est. annual revenue; ~$100M–$250M est. valuation ($78M raised). |
 
-## Open-Source GitHub Projects
+---
 
-- **[SelfTax](https://github.com/selftax/selftax)**  
-  **The most complete open-source US consumer tax engine with AI-assisted document parsing.** **AGPL-3.0 licensed** . **Deterministic tax math**—"All tax math is deterministic code — pure functions you can read and audit. No LLM touches your tax calculation. Ever." . **AI is used only as a document parser** for unstructured files (rental statements, property management reports) that don't follow standard IRS formats. **Simple returns (W-2, 1099, 1098) require no AI at all**—everything runs locally in the browser . **Privacy architecture**: SSN, name, and address are stripped locally before anything leaves your device; structured forms are processed entirely in-browser; unstructured documents have PII replaced with placeholders before AI interpretation . **Supported forms**: W-2, Schedule E rental with passive loss (Form 8582), Schedule D capital loss carryover, Schedule A itemized (SALT, mortgage interest), Child Tax Credit (Schedule 8812), dependent care credit (Form 2441), QBI deduction (Form 8995) . **Auto-fills supported free IRS filing sites** directly in the browser . **Best for US taxpayers wanting a free, auditable, privacy-preserving alternative to TurboTax** for simple-to-moderate returns.
+## 💻 Open-Source GitHub Projects
 
-- **[itr-agent](https://www.npmjs.com/package/itr-agent)**  
-  **The most sophisticated open-source Indian ITR filing agent.** **MIT licensed** . **Local-first**: no accounts, no uploads, no cloud; your PAN never leaves the process (masked in output) . **Claude interviews you one question at a time**, picks your ITR form (ITR-1/2/3/4), computes tax deterministically on your machine, reconciles documents, and walks you to the portal's submit button . **Deterministic computation**: FY 2025-26 (AY 2026-27) slabs, standard deduction, 87A rebate with marginal relief, 111A/112A capital gains, surcharge with 15% gains cap, 4% cess . **Document parsing**: Form 16, AIS (decrypted on-device with AES-256-CBC/PBKDF2), Form 26AS, broker P&L . **Reconciliation**: Form 16 vs AIS vs 26AS mismatch report to pre-empt 143(1)(a) and 139(9) notices . **MCP server** for Claude Desktop/Code and any MCP client . **Best for Indian taxpayers** wanting a local-first, agent-guided ITR workflow with deterministic math and document reconciliation.
+Sorted by GitHub star count (descending):
 
-- **[itr-tool](https://pypi.org/project/itr-tool/2.0.1/)**  
-  **Offline Indian income tax computation tool for salaried individuals with ESOP/ESPP/RSU.** **Python 3.11+** . **Parses Form 16, AIS, 26AS, E-Trade exports, broker P&L, and mutual fund reports** . **Computes tax under both old and new regimes**, generates ITR-1/ITR-2 JSON, Statement of Total Income (STI), and PDF computation sheets . **CA-ready report** with 11 sections including salary, capital gains detail, wash sale G&L, MF, collation log, and exchange rates . **Folder-per-assessment-year structure** with config.yaml for personal details and deductions . **Best for Indian salaried taxpayers with equity compensation** wanting offline computation and CA-ready output.
+- **[PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+  **Open-source U.S. federal individual income and payroll tax microsimulation model (Python).** Widely used by policy analysts, researchers, and developers to compute deterministic U.S. federal tax liabilities programmatically.
 
-- **[OpenTaxSolver](https://opentaxsolver.sourceforge.net/index.html)**  
-  **The long-standing GPL-licensed US federal and state tax calculator.** **GPLv2**, C. **Free, safe, and secure program for calculating Tax Form entries for Federal and State personal income taxes** . **Automatically fills out and prints your forms** . Positioned as a no-cost alternative to TurboTax for basic federal/state computation . **Best for US filers wanting a simple, established open-source calculator** without guided interview features.
+- **[NidheeshJain/itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill)** [![GitHub stars](https://img.shields.io/github/stars/NidheeshJain/itr-prep-skill?style=social&color=white)](https://github.com/NidheeshJain/itr-prep-skill/stargazers)  
+  **Indian Income Tax Return (ITR) preparation skill.** Parses financial documents (Form 16, AIS, Form 26AS) to reconcile taxes, compare Old vs. New tax regimes, and prepare portal-ready ITR data packs.
 
-- **[taxbrainai-mcp](https://pypi.org/project/taxbrainai-mcp/)**  
-  **Standalone MCP server exposing deterministic Indian income-tax tools.** **MIT licensed** . **Runs fully offline with no API keys**—no LLM call anywhere in the package . **Tools**: `compute_tax` (Decimal compute, Hypothesis-verified, cross-checked against official ITR utilities), `regime_compare` (old vs new with statutory citations), `simulate_scenario` (what-if analysis) . **Deterministic statute graph** vendored inside the package . Covers AY 2026-27 / FY 2025-26 for resident individuals/HUF (ITR-1/2/3/4) . **Best for developers** wanting a testable, offline Indian tax computation library or MCP tool for AI agents.
+- **[karanb192/itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
+  **Deterministic Indian income tax engine and AI-agent CLI skill (Python).** Designed for Claude Code, Codex, and Gemini to compute liabilities across regimes and format portal-ready data packs.
 
-### Additional Strong Open-Source Options
+- **[selftax/selftax](https://github.com/selftax/selftax)** [![GitHub stars](https://img.shields.io/github/stars/selftax/selftax?style=social&color=white)](https://github.com/selftax/selftax/stargazers)  
+  **AGPL-3.0 licensed U.S. consumer tax engine with AI-assisted document parsing.** Deterministic tax math runs locally in the browser for W-2, 1099, 1098, Schedule A/D/E, and auto-fills supported free IRS filing sites with PII stripped before any AI parsing.
 
-- **Telos Tax** — **Experimental prototype built by a journalist with no coding or tax experience using Claude AI** (234,000 lines of code). **⚠️ Not for actual filing**—the creator explicitly warns "It's possible Claude got everything wrong" and released it for stress-testing by tax professionals . **Best as a proof-of-concept** for AI-generated tax software, not production use.
-- **Simplify Tax** — **AI-powered Indian tax summary and optimization tool** using CrewAI agents and Google Gemini. **MIT licensed** . Analyzes bank statements, classifies income, calculates tax under both regimes, and recommends the best regime . **Best for Indian taxpayers wanting AI-assisted tax optimization** with a local-first approach.
-- **IRS Direct File (source code)** — **The IRS released the majority of Direct File's source code to GitHub** in 2025, establishing trust with taxpayers and protecting the work regardless of future program status . **Best for transparency**—not a self-hosted tool, but the government's own filing software source.
+- **[rohitthink/freefile](https://github.com/rohitthink/freefile)** [![GitHub stars](https://img.shields.io/github/stars/rohitthink/freefile?style=social&color=white)](https://github.com/rohitthink/freefile/stargazers)  
+  **Privacy-first local application for Indian freelancers (Next.js / Python / Tauri).** Helps freelancers navigate and prepare Indian Income Tax Returns locally without cloud uploads.
 
-**Frameworks for building custom systems**: Choose **SelfTax** for a US-focused engine with deterministic math and AI-assisted parsing , **itr-agent** for an Indian local-first agent-guided workflow , or **OpenTaxSolver** for a simple GPL-licensed calculator. For developers building custom tools, **taxbrainai-mcp** provides a testable, offline computation library.
+- **[Sagargupta16/itr-agent](https://github.com/Sagargupta16/itr-agent)** [![GitHub stars](https://img.shields.io/github/stars/Sagargupta16/itr-agent?style=social&color=white)](https://github.com/Sagargupta16/itr-agent/stargazers)  
+  **MIT-licensed local-first Indian ITR filing agent & MCP server.** Interviews you step-by-step, parses Form 16, AIS (decrypted on-device), Form 26AS, and broker P&L, reconciles mismatches, and computes deterministic tax.
 
-## How to Contribute
+- **[robertdigital/OpenTaxSolver](https://github.com/robertdigital/OpenTaxSolver)** [![GitHub stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers)  
+  **Long-standing GPLv2-licensed U.S. federal and state tax calculator (C).** Computes tax form entries and automatically fills out and prints PDF tax forms without cloud dependencies.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+### 🧩 Additional Open-Source & Package Options
 
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Tax preparation software handles extremely sensitive PII including SSNs, income details, and bank information. **Only use tools that can demonstrate local-first processing or strong encryption**—review each project's privacy architecture before entering real data.
-- **Open-source tax software is a young and risky category.** **SelfTax explicitly warns it is built but "not yet fully tested"** for many forms (1099 dividends, capital gains, Schedule C, K-1, etc.) . **Telos Tax's creator explicitly warns not to file with it**—it is an experimental prototype built without tax expertise . **OpenTaxSolver is a simple calculator**, not a guided filing platform. **itr-agent and itr-tool assume resident status**—NRI/RNOR computation differs . **Commercial platforms (TurboTax, H&R Block) have decades of validation and IRS e-file certification**, but charge per-return and upsell aggressively. **Validate whether you need a production filing tool (commercial) or an auditable calculator (SelfTax, itr-tool)** and always cross-check outputs against official IRS/IT department guidance before filing.
+- **[itr-tool](https://pypi.org/project/itr-tool/2.0.1/)** — Offline Python 3.11+ Indian income tax computation tool for salaried individuals with ESOP/ESPP/RSU, generating ITR-1/ITR-2 JSON and CA-ready PDF reports.
+- **[taxbrainai-mcp](https://pypi.org/project/taxbrainai-mcp/)** — MIT-licensed standalone offline MCP server exposing deterministic Indian income-tax tools (`compute_tax`, `regime_compare`, `simulate_scenario`).
+- **Telos Tax** — Experimental AI-generated tax software prototype (not for production filing).
+- **Simplify Tax** — MIT-licensed AI-powered Indian tax summary and regime optimization tool using CrewAI and Google Gemini.
 
 ---
 
-**Made for taxpayers, tax technologists, and developers building transparent filing infrastructure.**  
-Let's make consumer tax preparation more open, auditable, and privacy-preserving.
+## 🤝 How to Contribute
+
+1. Fork this repository.
+2. Add or update a SaaS platform or open-source project with accurate, verifiable details.
+3. Open a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Consumer-Tax-Preparation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Consumer-Tax-Preparation&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Consumer Tax Preparation**! If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with friends, colleagues, or tax-prep communities
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and research!
+
+---
+
+## ⚠️ Disclaimer
+
+This repository is for informational purposes only and does not constitute tax, legal, or financial advice. Always verify calculations and filing requirements with official tax authorities or a qualified tax professional.
