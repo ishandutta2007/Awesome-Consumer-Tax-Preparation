@@ -1,6 +1,6 @@
 # Awesome-Consumer-Tax-Preparation
 
-# Top Consumer Tax Preparation Ecosystem
+## Top Consumer Tax Preparation Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on DIY Filing, Document Parsing & Self-Hosted Tax Engines*  
