@@ -47,27 +47,27 @@ The global tax preparation software market is estimated at roughly **$10.1 billi
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   **Open-source U.S. federal individual income and payroll tax microsimulation model (Python).** Widely used by policy analysts, researchers, and developers to compute deterministic U.S. federal tax liabilities programmatically.
 
-- **[NidheeshJain/itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill)** [![GitHub stars](https://img.shields.io/github/stars/NidheeshJain/itr-prep-skill?style=social&color=white)](https://github.com/NidheeshJain/itr-prep-skill/stargazers)  
+- **[NidheeshJain/itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill)** [![GitHub_Stars](https://img.shields.io/github/stars/NidheeshJain/itr-prep-skill?style=social&color=white)](https://github.com/NidheeshJain/itr-prep-skill/stargazers)  
   **Indian Income Tax Return (ITR) preparation skill.** Parses financial documents (Form 16, AIS, Form 26AS) to reconcile taxes, compare Old vs. New tax regimes, and prepare portal-ready ITR data packs.
 
-- **[karanb192/itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
+- **[karanb192/itr-wala](https://github.com/karanb192/itr-wala)** [![GitHub_Stars](https://img.shields.io/github/stars/karanb192/itr-wala?style=social&color=white)](https://github.com/karanb192/itr-wala/stargazers)  
   **Deterministic Indian income tax engine and AI-agent CLI skill (Python).** Designed for Claude Code, Codex, and Gemini to compute liabilities across regimes and format portal-ready data packs.
 
-- **[selftax/selftax](https://github.com/selftax/selftax)** [![GitHub stars](https://img.shields.io/github/stars/selftax/selftax?style=social&color=white)](https://github.com/selftax/selftax/stargazers)  
+- **[selftax/selftax](https://github.com/selftax/selftax)** [![GitHub_Stars](https://img.shields.io/github/stars/selftax/selftax?style=social&color=white)](https://github.com/selftax/selftax/stargazers)  
   **AGPL-3.0 licensed U.S. consumer tax engine with AI-assisted document parsing.** Deterministic tax math runs locally in the browser for W-2, 1099, 1098, Schedule A/D/E, and auto-fills supported free IRS filing sites with PII stripped before any AI parsing.
 
-- **[rohitthink/freefile](https://github.com/rohitthink/freefile)** [![GitHub stars](https://img.shields.io/github/stars/rohitthink/freefile?style=social&color=white)](https://github.com/rohitthink/freefile/stargazers)  
+- **[rohitthink/freefile](https://github.com/rohitthink/freefile)** [![GitHub_Stars](https://img.shields.io/github/stars/rohitthink/freefile?style=social&color=white)](https://github.com/rohitthink/freefile/stargazers)  
   **Privacy-first local application for Indian freelancers (Next.js / Python / Tauri).** Helps freelancers navigate and prepare Indian Income Tax Returns locally without cloud uploads.
 
-- **[Sagargupta16/itr-agent](https://github.com/Sagargupta16/itr-agent)** [![GitHub stars](https://img.shields.io/github/stars/Sagargupta16/itr-agent?style=social&color=white)](https://github.com/Sagargupta16/itr-agent/stargazers)  
+- **[Sagargupta16/itr-agent](https://github.com/Sagargupta16/itr-agent)** [![GitHub_Stars](https://img.shields.io/github/stars/Sagargupta16/itr-agent?style=social&color=white)](https://github.com/Sagargupta16/itr-agent/stargazers)  
   **MIT-licensed local-first Indian ITR filing agent & MCP server.** Interviews you step-by-step, parses Form 16, AIS (decrypted on-device), Form 26AS, and broker P&L, reconciles mismatches, and computes deterministic tax.
 
-- **[robertdigital/OpenTaxSolver](https://github.com/robertdigital/OpenTaxSolver)** [![GitHub stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers)  
+- **[robertdigital/OpenTaxSolver](https://github.com/robertdigital/OpenTaxSolver)** [![GitHub_Stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers)  
   **Long-standing GPLv2-licensed U.S. federal and state tax calculator (C).** Computes tax form entries and automatically fills out and prints PDF tax forms without cloud dependencies.
 
 ### 🧩 Additional Open-Source & Package Options
