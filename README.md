@@ -47,7 +47,7 @@ The global tax preparation software market is estimated at roughly **$10.1 billi
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   **Open-source U.S. federal individual income and payroll tax microsimulation model (Python).** Widely used by policy analysts, researchers, and developers to compute deterministic U.S. federal tax liabilities programmatically.
